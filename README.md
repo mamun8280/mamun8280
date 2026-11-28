@@ -1,36 +1,117 @@
-![Banner](./assets/mamun-banner.png)
-<h1 align="center">Hi 👋, I'm MAMUN</h1>
-<h3 align="center">A passionate Full-stack developer from Bangladesh</h3>
-<img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
 
+<div align="center">
 
-<p align="left"> <a href="https://twitter.com/gamernafis36245" target="blank"><img src="https://img.shields.io/twitter/follow/gamernafis36245?logo=twitter&style=for-the-badge" alt="gamernafis36245" /></a> </p>
+# 👋 Hi, I'm Mamun
 
-- 🌱 I’m currently learning **React, Typescript,javaScript, Tailwind, python**
+### 💻 Full-Stack Developer | MERN Stack Developer
 
-- 👯 I'm looking to collaborate on **Open Source Frontend/Full-Stack Projects**
-
-- 🤝 I’m looking for help with **Advanced Node.js & TypeScript**
-
-- 💬 Ask me about **React, Typescript,javaScript, Tailwind**
-
-- 📫 How to reach me **mdmamun769158@gmail.com**
-
-- ⚡ Fun fact **I am Funny**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/gamernafis36245" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="gamernafis36245" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/ma-mun-55188432b" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ma-mun-55188432b" height="30" width="40" /></a>
-<a href="https://fb.com/mhmd.mamwn.717342" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="mhmd.mamwn.717342" height="30" width="40" /></a>
-<a href="https://instagram.com/md_ma_mun_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="md_ma_mun_" height="30" width="40" /></a>
+<p>
+  Building modern, responsive & user-friendly web applications.
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=F5B82E&center=true&vCenter=true&width=600&lines=Full+Stack+Web+Developer;Next.js+%7C+React+%7C+Node.js;Turning+Ideas+Into+Reality" alt="Typing SVG" />
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mamun8280&show_icons=true&locale=en&layout=compact" alt="mamun8280" /></p>
+</div>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mamun8280&show_icons=true&locale=en" alt="mamun8280" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mamun8280&" alt="mamun8280" /></p>
+<img align="right" alt="Coding Animation" width="350" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif" />
+
+## 🚀 About Me
+
+- 🌍 I'm a passionate **Full-Stack Developer** from Bangladesh.
+- 💻 I love building modern and interactive web applications.
+- 🌱 Currently exploring **React, Next.js, TypeScript & Node.js**.
+- 👯 Looking to collaborate on **Open Source & Full-Stack Projects**.
+- 🤝 Interested in learning **Advanced Node.js & Backend Architecture**.
+- 💬 Ask me about **React, JavaScript, Next.js, Tailwind CSS & MongoDB**.
+- 📫 Email: **mdmamun769158@gmail.com**
+- ⚡ Fun fact: **I love coding and making people smile!**
+
+<br clear="both"/>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="left">
+  <a href="https://linkedin.com/in/ma-mun-55188432b">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://github.com/mamun8280">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+  <a href="mailto:mdmamun769158@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
+  </a>
+  <a href="https://instagram.com/md_ma_mun_">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram" />
+  </a>
+  <a href="https://fb.com/mhmd.mamwn.717342">
+    <img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook" />
+  </a>
+</p>
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+### 💻 Frontend Development
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" />
+</p>
+
+### ⚙️ Backend Development
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" />
+</p>
+
+### 🎨 Design & Development Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,python" />
+</p>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=mamun8280&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mamun8280&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🔥 GitHub Streak
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=mamun8280&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mamun8280&theme=tokyo-night&hide_border=true" width="100%" />
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 "Code. Create. Innovate. Repeat."
+
+⭐ **Thanks for visiting my profile! Let's build something amazing together.**
+
+</div>
