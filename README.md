@@ -1,4 +1,6 @@
-
+<div align="center">
+  <img src="./assets/mamun-banner.png" width="100%" alt="Mamun GitHub Banner" />
+</div>
 <div align="center">
 
 # 👋 Hi, I'm Mamun
